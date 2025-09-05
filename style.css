@@ -1,0 +1,14 @@
+label {
+  display: block;          /* Gör så att label hamnar på egen rad */
+  margin-top: 10px;        /* Ger avstånd ovanför varje label */
+  margin-bottom: 5px;      /* Ger lite avstånd mellan texten och input */
+}
+
+input {
+  display: block;          /* Gör att input hamnar på egen rad */
+  margin-bottom: 15px;     /* Avstånd mellan olika input-fält */
+  padding: 8px;            /* Lite luft inuti boxen */
+  width: 100%;             /* Gör input lika bred som containern */
+  max-width: 300px;        /* Begränsar bredden */
+  box-sizing: border-box;  /* Viktigt så padding inte gör boxen bredare */
+}
